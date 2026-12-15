@@ -1,8 +1,8 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "The spatiotemporal neural dynamics of object recognition for natural images and line drawings (MEG)\n",
-  "description": "This dataset contains raw magnetoencephalography (MEG) recordings acquired while participants viewed natural images and line drawings of objects. It was collected to study the spatiotemporal neural dynamics of object recognition. Each subject has 9 runs, and the dataset includes event files with onsets, durations and trial types for every non-catch trial.",
+  "description": "Raw magnetoencephalography (MEG) recordings from a study of the spatiotemporal neural dynamics of object recognition for natural images and line drawings. Each subject contributed 9 runs, and BIDS event files give onsets, durations and trial types for every trial except catch trials. The dataset accompanies a preprint on how the brain represents and recognizes natural photographs versus line drawings of objects.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,19 +15,25 @@
       "term": "MEG"
     },
     {
+      "term": "magnetoencephalography"
+    },
+    {
       "term": "object recognition"
     },
     {
-      "term": "line drawings"
+      "term": "natural images"
     },
     {
-      "term": "natural images"
+      "term": "line drawings"
     },
     {
       "term": "visual perception"
     },
     {
       "term": "neural dynamics"
+    },
+    {
+      "term": "decoding"
     }
   ],
   "related_identifiers": [
@@ -82,7 +88,8 @@
     ".json",
     ".jsonl",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "c98e9a702745c62ad044583ae2799e4eca61b1b5227619e226785e5defc983db"
+  "source_hash": "1117390b9698509f0127965a35ca64e8c687084ffb63ef6590a61742e457550b"
 }
