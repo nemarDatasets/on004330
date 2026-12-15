@@ -1,7 +1,8 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "The spatiotemporal neural dynamics of object recognition for natural images and line drawings (MEG)\n",
+  "description": "This dataset contains raw magnetoencephalography (MEG) recordings acquired while participants viewed natural images and line drawings of objects. It was collected to study the spatiotemporal neural dynamics of object recognition. Each subject has 9 runs, and the dataset includes event files with onsets, durations and trial types for every non-catch trial.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,6 +10,26 @@
     "Radoslaw M. Cichy": {},
     "Martin N. Hebart": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "line drawings"
+    },
+    {
+      "term": "natural images"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "neural dynamics"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004330.v1.0.0",
@@ -32,6 +53,10 @@
       "award_number": "ERC-StG-2021-101039712"
     },
     {
+      "funder_name": "ERC",
+      "award_number": "ERC-StG-2018-803370"
+    },
+    {
       "funder_name": "DFG",
       "award_number": "CI241/1-1"
     },
@@ -42,19 +67,15 @@
     {
       "funder_name": "DFG",
       "award_number": "CI241/7-1"
-    },
-    {
-      "funder_name": "ERC",
-      "award_number": "ERC-StG-2018-803370"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "154 GB (271 files)"
   ],
   "formats": [
     ".fif",
@@ -62,27 +83,6 @@
     ".jsonl",
     ".md",
     ".tsv"
-  ],
-  "description": "This dataset contains raw magnetoencephalography (MEG) recordings acquired while participants viewed natural images and line drawings of objects. It was collected to study the spatiotemporal neural dynamics of object recognition. Each subject completed 9 runs, and events files give the onsets, durations and trial types for each trial, excluding catch trials.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "object recognition"
-    },
-    {
-      "term": "line drawings"
-    },
-    {
-      "term": "natural images"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "neural dynamics"
-    }
   ],
   "source_hash": "c98e9a702745c62ad044583ae2799e4eca61b1b5227619e226785e5defc983db"
 }
