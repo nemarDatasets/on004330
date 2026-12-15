@@ -18,12 +18,13 @@
   "ReferencesAndLinks": [
     "https://biorxiv.org/cgi/content/short/2022.08.12.503484v1"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds004330.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on004330",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds004330.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds004330/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
