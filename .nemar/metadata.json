@@ -1,46 +1,88 @@
 {
   "version": "2.0",
-  "dataset_id": "on004330",
-  "source": "openneuro",
-  "source_id": "ds004330",
+  "pipeline_stage": "enriched",
   "title": "The spatiotemporal neural dynamics of object recognition for natural images and line drawings (MEG)\n",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Johannes J.D. Singer": {},
     "Radoslaw M. Cichy": {},
     "Martin N. Hebart": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004330.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on004330",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004330",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
-    "meg"
-  ],
-  "datatypes": [
-    "meg"
   ],
   "funding_references": [
     {
-      "funder_name": "ERC-StG-2021-101039712"
+      "funder_name": "ERC",
+      "award_number": "ERC-StG-2021-101039712"
     },
     {
-      "funder_name": "CI241/1-1"
+      "funder_name": "DFG",
+      "award_number": "CI241/1-1"
     },
     {
-      "funder_name": "CI241/3-1"
+      "funder_name": "DFG",
+      "award_number": "CI241/3-1"
     },
     {
-      "funder_name": "CI241/7-1"
+      "funder_name": "DFG",
+      "award_number": "CI241/7-1"
     },
     {
-      "funder_name": "ERC-StG-2018-803370"
+      "funder_name": "ERC",
+      "award_number": "ERC-StG-2018-803370"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset contains raw magnetoencephalography (MEG) recordings acquired while participants viewed natural images and line drawings of objects. It was collected to study the spatiotemporal neural dynamics of object recognition. Each subject completed 9 runs, and events files give the onsets, durations and trial types for each trial, excluding catch trials.",
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "line drawings"
+    },
+    {
+      "term": "natural images"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "neural dynamics"
+    }
+  ],
+  "source_hash": "c98e9a702745c62ad044583ae2799e4eca61b1b5227619e226785e5defc983db"
 }
