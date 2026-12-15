@@ -9,3 +9,5 @@ For a full description of the paradigm and the employed procedures please see th
 Results for the first-level analyses for this data can be found on OSF (https://osf.io/vsc6y/). Code for the analysis of the data can be found on Github (https://github.com/Singerjohannes/object_drawing_dynamics/). 
 
 
+
+1 FIF recording is published as OpenNeuro holds it: NEMAR could not read it to check or scrub identifiers (`fif-corrupt` x 1).
