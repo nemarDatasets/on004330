@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on004330-blue)](https://doi.org/10.82901/nemar.on004330)
+
 This dataset contains the raw MEG data accompanying the paper "The spatiotemporal neural dynamics of object recognition for natural images and line drawings" (Link to preprint: https://biorxiv.org/cgi/content/short/2022.08.12.503484v1). Please cite the above paper if you use this data.
 
 The dataset includes:
